@@ -2,13 +2,13 @@
 <search>
   <entry>
     <title>Xiaoyu Xie</title>
-    <url>/2026/11/24/index/</url>
+    <url>/2026/12/12/index/</url>
     <content><![CDATA[<section class="hero">
 <img class="hero-photo" src="/img/avatar.jpeg" alt="Portrait of Xiaoyu Xie">
 <div>
 <h1>Xiaoyu Xie</h1>
 <p class="role">Senior Research Scientist at Meta &middot; Ph.D. at Northwestern University</p>
-<p class="tagline">My research integrates <strong>physics and prior knowledge into machine learning</strong> to build interpretable, scalable AI, with applications in scientific discovery, additive manufacturing, fluid mechanics, and ads bidding. I completed my Ph.D. in Mechanical Engineering under <a href="https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/liu-kam-wing.html" target="_blank" rel="noopener">Prof. Wing Kam Liu</a>.</p>
+<p class="tagline">My research lies at the intersection of <strong>machine learning, physical sciences, and engineering</strong>. I develop interpretable, data-efficient, and scalable machine learning methods by integrating physical principles, mathematical structures, and domain knowledge. My research spans physical law discovery, neural surrogate modeling, and mechanistic digital twins for manufacturing. I completed my Ph.D. in Mechanical Engineering under <a href="https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/liu-kam-wing.html" target="_blank" rel="noopener">Prof. Wing Kam Liu</a>.</p>
 <div class="hero-links">
 <a href="mailto:xiaoyuxie2020@u.northwestern.edu"><i class="fas fa-envelope"></i>Email</a>
 <a href="https://scholar.google.com/citations?user=A5idlREAAAAJ&hl=en&oi=ao" target="_blank" rel="noopener"><i class="fas fa-graduation-cap"></i>Google Scholar</a>
@@ -22,9 +22,9 @@
 <h2 class="section">Research</h2>
 
 <div class="dirs">
-<a class="dir" href="/Research/#discovery"><span class="num">01</span><h3>Discovery of Governing Laws</h3><p>Dimensionless numbers, scaling laws, and PDEs from scarce, noisy data.</p></a>
-<a class="dir" href="/Research/#rom"><span class="num">02</span><h3>Reduced-Order Modeling</h3><p>Compact latent dynamics for fast, accurate spatiotemporal surrogates.</p></a>
-<a class="dir" href="/Research/#twin"><span class="num">03</span><h3>ML-Based Digital Twins</h3><p>Process&ndash;structure&ndash;property prediction in metal additive manufacturing.</p></a>
+<a class="dir" href="/Research/#discovery"><span class="num">01</span><h3>Physical Law Discovery</h3><p>Discovering physical laws and underlying mechanisms from limited and noisy data.</p></a>
+<a class="dir" href="/Research/#rom"><span class="num">02</span><h3>Neural Surrogate Modeling</h3><p>Developing efficient and reliable machine learning methods for modeling, simulating, and predicting complex physical systems.</p></a>
+<a class="dir" href="/Research/#twin"><span class="num">03</span><h3>Mechanistic Digital Twins</h3><p>Physics-embedded digital twins that learn from sensor data to monitor, predict, and improve manufacturing processes.</p></a>
 </div>
 
 <h2 class="section">News</h2>
@@ -81,12 +81,13 @@
     <title>Research</title>
     <url>/Research/index.html</url>
     <content><![CDATA[<div class="vision">
-<p>Many scientific and engineering systems are governed by physical principles that purely data-driven models ignore, while first-principles simulation is often too slow or incomplete to be used directly. My research integrates <strong>physics and prior knowledge into machine learning</strong> (dimensional invariance, governing-equation structure, domain-specific features) to build AI that is <strong>interpretable, data-efficient, and scalable</strong>, and that works with the noisy, scarce measurements found in practice.</p>
-<p>The work falls into three connected directions, with applications in materials and manufacturing, fluid mechanics, and large-scale ML systems.</p>
+<p>My research focuses on <strong>scientific machine learning</strong> for complex physical systems where neither first principles nor data alone are enough. High-fidelity simulations are accurate but often too expensive for design, uncertainty quantification, or real-time decisions, and parts of the underlying physics remain unknown. Purely data-driven models, in turn, need large datasets, act as black boxes, and can produce physically implausible predictions.</p>
+<p>I develop methods that close this gap by embedding <strong>physical laws, mathematical structures, and mechanistic knowledge</strong> directly into learning, so that models remain physically consistent and interpretable while learning from scarce, noisy, and high-dimensional data.</p>
+<p>This work is organized into three interconnected directions: uncovering physical laws from data, building fast and reliable neural surrogates for expensive simulations, and developing mechanistic digital twins for manufacturing.</p>
 </div>
 
 <section class="direction" id="discovery">
-<div class="direction-head"><span class="num">01</span><h2>Data-Driven Discovery of Governing Laws</h2><p>Discovering interpretable physical laws (dimensionless numbers, scaling laws, and governing PDEs) from scarce, noisy measurements by building physical principles into the learning algorithm.</p></div>
+<div class="direction-head"><span class="num">01</span><h2>Data-Driven Discovery of Physical Laws</h2><p class="lede">Discovering the fundamental principles governing complex physical systems.</p><p>This research direction focuses on developing machine learning methods to uncover governing laws, physical relationships, and underlying mechanisms from observational and experimental data. A particular emphasis is placed on scientific interpretability, physical consistency, and robust discovery under limited and noisy measurements. For example, dimensionless learning reduces a high-dimensional space of process and material parameters to a few physically interpretable dimensionless numbers and the scaling laws that connect them.</p><p class="topics"><span>Research topics:</span> Governing equation discovery, dimensionless learning, scaling laws, and interpretable machine learning.</p></div>
 <div class="entries">
 <div class="featured">
 <div class="title" style="font-weight:700;font-size:1.12rem"><span class="badge">New</span>UNIDE: Cross-PDE Learning for Noise-Robust Discovery of Governing Equations</div>
@@ -102,14 +103,14 @@
 </section>
 
 <section class="direction" id="rom">
-<div class="direction-head"><span class="num">02</span><h2>Data-Driven Reduced-Order Modeling</h2><p>Fast, accurate surrogates for spatiotemporal systems whose governing equations are unknown or too expensive to solve, by learning compact latent dynamics.</p></div>
+<div class="direction-head"><span class="num">02</span><h2>Data-Driven Surrogate Modeling</h2><p class="lede">Learning efficient and reliable computational models of physical systems.</p><p>This research direction focuses on integrating machine learning with scientific computing to model, simulate, and predict complex physical phenomena. The goal is to develop computationally efficient and physically meaningful representations that capture essential system dynamics while reducing the cost of conventional numerical simulations.</p><p class="topics"><span>Research topics:</span> Operator learning, reduced-order modeling, dynamical systems, and machine learning for scientific computing.</p></div>
 <div class="entries">
 <div class="entry"><img class="thumb" src="/images/OperatorLearning.png" alt="Smooth and sparse latent dynamics in operator learning with jerk regularization" loading="lazy"><div><div class="title">Smooth and sparse latent dynamics in operator learning with jerk regularization</div><div class="authors"><strong>Xie, X.</strong>, Mowlavi, S., &amp; Benosman, M.</div><div class="venue"><em>NeurIPS 2025 Workshop ML4PS</em> &middot; arXiv:2402.15636</div><p class="desc">Jerk regularization on an implicit-neural-representation autoencoder with neural-ODE latent dynamics yields smoother, sparser latent trajectories, better accuracy and convergence, and inference at any spatial or temporal resolution. Demonstrated on unsteady Navier&ndash;Stokes flow.</p><div class="links"><a href="https://arxiv.org/abs/2402.15636" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i>arXiv</a></div></div></div>
 </div>
 </section>
 
 <section class="direction" id="twin">
-<div class="direction-head"><span class="num">03</span><h2>Machine Learning-Based Digital Twin</h2><p>Predicting process&ndash;structure&ndash;property relationships in metal additive manufacturing from thermal histories, with domain knowledge built into the model.</p></div>
+<div class="direction-head"><span class="num">03</span><h2>Mechanistic Intelligent Digital Twins</h2><p class="lede">Digital counterparts of manufacturing processes that learn from data while staying grounded in physics.</p><p>Physics-based simulations of processes such as metal additive manufacturing are accurate but far too slow for real-time use, while in-situ sensors produce high-dimensional, noisy data that are hard to interpret, and high-fidelity observations of internal phenomena are scarce. Building on my Ph.D. dissertation, this direction develops mechanistic intelligent digital twins that combine physics-based simulation, data-driven learning, and sensor feedback. By embedding physical laws and mechanistic insight into the model, the twin can infer internal process phenomena and material properties from measurable signals, supporting process monitoring, defect mitigation, and process optimization.</p><p class="topics"><span>Research topics:</span> Mechanistic digital twins, process&ndash;structure&ndash;property relationships, in-situ process monitoring, multi-fidelity modeling, and process optimization and control.</p></div>
 <div class="entries">
 <div class="entry"><img class="thumb" src="/images/npj.png" alt="Mechanistic data-driven prediction of as-built mechanical properties in metal additive manufacturing" loading="lazy"><div><div class="title">Mechanistic data-driven prediction of as-built mechanical properties in metal additive manufacturing</div><div class="authors"><strong>Xie, X.</strong>, Bennett, J., Saha, S., Lu, Y., Cao, J., Liu, W. K., &amp; Gan, Z.</div><div class="venue"><em>npj Computational Materials</em>, 7(1), 1&ndash;12 (2021)</div><p class="desc">Wavelet transforms and convolutional neural networks map thermal histories to location-dependent mechanical properties, and importance analysis reveals the dominant temperature ranges and frequencies, using only a small amount of noisy experimental data.</p><div class="links"><a href="https://doi.org/10.1038/s41524-021-00555-z" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i>Paper</a></div></div></div>
 </div>

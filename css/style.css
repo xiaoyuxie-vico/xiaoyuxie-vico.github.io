@@ -177,7 +177,10 @@ details.abs > .abs-body {
 .direction-head .num { font-size: 1.6rem; color: var(--accent); font-weight: 700; }
 .direction-head h2 { font-size: 1.65rem; letter-spacing: -0.01em; }
 .direction-head p { grid-column: 2; color: var(--muted); margin: 6px 0 0; font-size: 1.08rem; }
-.direction .entries { margin-left: calc(3.2rem + 10px); margin-top: 10px; }
+.direction-head p.lede { color: var(--text); font-weight: 700; font-size: 1.12rem; margin-top: 8px; }
+.direction-head p.topics { font-size: 1rem; }
+.direction-head p.topics span { color: var(--text); font-weight: 700; }
+.direction .entries { margin-left: calc(3.2rem + 10px); margin-top: 18px; }
 
 /* ---------- teaching ---------- */
 .course { display: grid; grid-template-columns: 10.5rem 1fr; gap: 18px; padding: 16px 0; border-top: 1px solid var(--rule); }
@@ -203,6 +206,7 @@ details.abs > .abs-body {
   .thumb { width: 100%; height: 150px; }
   .direction .entries { margin-left: 0; }
   .direction-head { grid-template-columns: 2.4rem 1fr; }
+  .direction-head h2 { font-size: 1.4rem; }
   .course { grid-template-columns: 1fr; gap: 2px; }
   .page-head h1 { font-size: 2rem; }
 }
