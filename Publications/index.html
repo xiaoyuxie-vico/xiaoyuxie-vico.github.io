@@ -1,8 +1,252 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Publications | Xiaoyu Xie</title><meta name="description" content="Publications in scientific machine learning, organized by discovery, prediction, and control."><meta name="author" content="Xiaoyu Xie"><link rel="canonical" href="https://xiaoyuxie.top/Publications/"><meta property="og:type" content="website"><meta property="og:site_name" content="Xiaoyu Xie"><meta property="og:title" content="Publications | Xiaoyu Xie"><meta property="og:description" content="Publications in scientific machine learning, organized by discovery, prediction, and control."><meta property="og:url" content="https://xiaoyuxie.top/Publications/"><meta property="og:image" content="https://xiaoyuxie.top/img/avatar.jpeg"><meta name="twitter:card" content="summary"><link rel="icon" href="/img/favicon.png"><link rel="stylesheet" href="/css/style.css"><script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Xiaoyu Xie","jobTitle":"Senior Research Scientist","worksFor":{"@type":"Organization","name":"Meta"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"Northwestern University"},{"@type":"CollegeOrUniversity","name":"University of Chinese Academy of Sciences"}],"url":"https://xiaoyuxie.top","sameAs":["https://github.com/xiaoyuxie-vico","https://www.linkedin.com/in/xyxie","https://scholar.google.com/citations?user=cFyGKYcAAAAJ"]}</script><!-- hexo injector head_end start -->
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.12.0/dist/katex.min.css">
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Publications | Xiaoyu Xie</title><meta name="description" content="Publications in scientific machine learning, organized by discovery, prediction, and control."><meta name="author" content="Xiaoyu Xie"><link rel="canonical" href="https://xiaoyuxie.top/Publications/"><meta property="og:type" content="website"><meta property="og:site_name" content="Xiaoyu Xie"><meta property="og:title" content="Publications | Xiaoyu Xie"><meta property="og:description" content="Publications in scientific machine learning, organized by discovery, prediction, and control."><meta property="og:url" content="https://xiaoyuxie.top/Publications/"><meta property="og:image" content="https://xiaoyuxie.top/img/avatar.jpeg"><meta name="twitter:card" content="summary"><link rel="icon" href="/img/favicon.png"><style>:root {
+  --text: #273649;
+  --ink: #122947;
+  --muted: #526478;
+  --faint: #607185;
+  --accent: #1b58a8;
+  --rule: #dbe3ec;
+  --panel: #f6f9fc;
+  --serif: Georgia, "Times New Roman", serif;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --wrap: 1136px;
+}
 
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/hexo-math@4.0.0/dist/style.css">
-<!-- hexo injector head_end end --><meta name="generator" content="Hexo 5.3.0"><link rel="alternate" href="/atom.xml" title="Xiaoyu Xie" type="application/atom+xml">
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 24px; }
+body { margin: 0; color: var(--text); background: #fff; font: 17px/1.65 var(--serif); }
+img { max-width: 100%; height: auto; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; text-underline-offset: 3px; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+.wrap { max-width: var(--wrap); margin: auto; padding: 0 36px; }
+main.wrap { padding-top: 52px; padding-bottom: 76px; }
+h1, h2, h3, h4 { color: var(--ink); line-height: 1.25; margin: 0; font-weight: 600; }
+p { margin: 0 0 1em; }
+.muted { color: var(--muted); }
+
+/* Shared navigation */
+.skip-link { position: absolute; top: 0; left: 12px; padding: 8px 16px; background: white; transform: translateY(-120%); }
+.skip-link:focus { transform: none; }
+main:focus { outline: none; }
+.intro p a, .dated a, .plain .m a, .page-head .lead a, .direction p a {
+  text-decoration: underline; text-underline-offset: 3px; text-decoration-color: #9bb5d7;
+}
+main a:hover { text-decoration-color: currentColor; }
+
+.site-header { border-bottom: 1px solid var(--rule); }
+.header-inner, .brand, .site-nav { display: flex; align-items: center; }
+.header-inner { justify-content: space-between; min-height: 76px; gap: 16px; }
+.brand { gap: 10px; font: bold 23px var(--serif); letter-spacing: -.035em; color: var(--ink); }
+.brand:hover { text-decoration: none; }
+.site-nav { gap: 36px; font: 500 15px/1.4 var(--sans); }
+.site-nav a { color: var(--text); padding: 10px 0; border-bottom: 2px solid transparent; }
+.site-nav a:hover, .site-nav a[aria-current] { color: var(--accent); text-decoration: none; border-color: currentColor; }
+.site-footer { border-top: 1px solid var(--rule); color: var(--faint); font: 14px/1.5 var(--sans); }
+.site-footer .wrap { padding-top: 22px; padding-bottom: 28px; }
+.site-footer .sep { margin: 0 8px; }
+.page-head { margin-bottom: 30px; }
+.page-head h1 { font-size: 2.6rem; letter-spacing: -.03em; }
+.page-head .lead { margin: 12px 0 0; color: var(--muted); font: 16px/1.6 var(--sans); }
+h2.section { display: flex; align-items: center; gap: 22px; font-size: 1.85rem; letter-spacing: -.025em; margin: 54px 0 24px; }
+h2.section::after { content: ""; flex: 1; height: 1px; background: var(--rule); }
+h2.section:first-child { margin-top: 0; }
+
+/* Profile and research statement */
+.hero { display: grid; grid-template-columns: 26% 1fr; gap: 5%; align-items: center; }
+.profile { text-align: center; }
+.hero-photo { display: block; width: min(208px, 90%); border-radius: 50%; margin: 0 auto 20px; }
+.profile h1 { font-size: 2.4rem; letter-spacing: -.04em; }
+.role, .degree { font: 15px/1.55 var(--sans); margin: 6px 0 0; }
+.role { color: var(--ink); font-weight: 500; }
+.degree { color: var(--muted); margin-top: 4px; }
+.intro { font: 16.5px/1.65 var(--sans); }
+.intro a { white-space: nowrap; }
+.intro p { margin: 0 0 14px; }
+.intro .tagline { font: 600 clamp(27px, 2.7vw, 34px)/1.23 var(--serif); color: #153e76; letter-spacing: -.028em; text-wrap: balance; margin-bottom: 18px; }
+.question { font: italic 20px/1.48 var(--serif); color: var(--ink); }
+.hero-links, .resources, .all-pubs, .jump-links { font: 600 14px/1.5 var(--sans); color: var(--accent); }
+.hero-links, .jump-links { display: flex; flex-wrap: wrap; gap: 10px 23px; }
+.hero-links { padding-top: 7px; }
+.hero-links a { display: inline-flex; gap: 7px; align-items: center; min-height: 28px; }
+.hero-links svg { width: 17px; height: 17px; fill: currentColor; }
+
+/* Research directions */
+.dirs { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(28px, 4vw, 52px); }
+.dir { display: block; color: var(--text); }
+.dir img { display: block; width: 100%; height: 92px; object-fit: contain; margin: 0 auto 18px; }
+.dir h3 { font-size: 1.35rem; letter-spacing: -.02em; color: var(--accent); }
+.dir p { margin: 8px 0 0; font: 16px/1.6 var(--sans); text-wrap: pretty; }
+.dir:hover { text-decoration: none; }
+.dir:hover h3, .dir:focus-visible h3 { text-decoration: underline; text-underline-offset: 4px; }
+
+/* Selected papers */
+.selected { display: grid; grid-template-columns: 1fr 1fr; gap: 36px 38px; }
+.selected article { display: flex; flex-direction: column; }
+.selected img { width: 100%; height: 210px; object-fit: contain; display: block; padding: 14px; border: 1px solid var(--rule); border-radius: 9px; margin-bottom: 18px; }
+.selected h3 { font-size: 1.45rem; letter-spacing: -.025em; }
+.selected p { color: var(--muted); font: 15px/1.6 var(--sans); }
+.selected a:hover h3 { color: var(--accent); }
+.selected .venue { color: var(--accent); font-size: 14px; font-weight: 500; margin: 7px 0 9px; }
+.resources { display: flex; gap: 16px; margin-top: auto; }
+.all-pubs span { font: 21px/1 var(--sans); transition: transform .2s; }
+.all-pubs:hover span { transform: translateX(4px); }
+.all-pubs { display: inline-flex; align-items: center; gap: 8px; margin-top: 30px; font-size: 16px; }
+
+/* News and awards */
+.dated { list-style: none; margin: 0; padding: 0; }
+.dated li { display: grid; grid-template-columns: 6.5rem 1fr; gap: 16px; padding: 8px 0; }
+.dated .when { color: var(--muted); font: 500 15px/1.85 var(--sans); font-variant-numeric: tabular-nums; white-space: nowrap; }
+details.more > summary { cursor: pointer; color: var(--accent); margin-top: 12px; list-style: none; font: 600 15px var(--sans); }
+details.more > summary::-webkit-details-marker { display: none; }
+details.more > summary::before { content: "+ "; }
+details.more[open] > summary::before { content: "− "; }
+
+/* Publication filters */
+[hidden] { display: none !important; }
+.filters { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin: 0 0 24px; }
+.filters button { cursor: pointer; font: 500 14px var(--sans); color: var(--muted); background: white; border: 1px solid var(--rule); border-radius: 6px; padding: 8px 13px; }
+.filters button:hover { border-color: var(--accent); }
+.filters button[aria-pressed="true"] { background: var(--accent); color: white; border-color: var(--accent); }
+.filters [role="status"] { color: var(--muted); margin-left: auto; font: 14px var(--sans); }
+@media (max-width: 500px) {
+  .filters { gap: 5px; }
+  .filters button { font-size: 13px; padding: 8px; }
+  .filters [role="status"] { width: 100%; margin-top: 6px; }
+}
+
+/* ---------- entries (papers / projects) ---------- */
+.entry { display: grid; grid-template-columns: 168px 1fr; gap: 22px; padding: 20px 0; border-top: 1px solid var(--rule); }
+.entry:first-of-type, .year-group .entry:nth-child(1 of .entry:not([hidden])) { border-top: none; }
+.thumb {
+  width: 168px; height: 112px; object-fit: contain; background: var(--panel);
+  border: 1px solid var(--rule); border-radius: 6px; padding: 4px;
+}
+.entry .title { font-weight: 700; font-size: 1.06rem; line-height: 1.35; margin-bottom: 4px; }
+.entry .title a { color: var(--text); }
+.entry .title a:hover { color: var(--accent); }
+.entry .authors { color: var(--muted); font-size: 0.98rem; }
+.entry .authors strong { color: var(--text); }
+.entry .venue { font-size: 0.98rem; }
+.entry .venue em, .entry .venue i { color: var(--text); }
+.entry .desc { margin: 8px 0 0; font-size: 1rem; line-height: 1.55; }
+.links { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; align-items: center; }
+.links a, .links summary {
+  display: inline-flex; align-items: center; gap: 5px; cursor: pointer;
+  font-size: 0.85rem; line-height: 1; padding: 8px 11px;
+  border: 1px solid var(--rule); border-radius: 5px; color: var(--muted);
+  font-family: -apple-system, "Helvetica Neue", Arial, sans-serif;
+}
+.links a:hover, .links summary:hover { color: var(--accent); border-color: var(--accent); text-decoration: none; }
+details.abs { display: contents; }
+details.abs > summary { list-style: none; }
+details.abs > summary::-webkit-details-marker { display: none; }
+details.abs[open] > summary { color: var(--accent); border-color: var(--accent); }
+details.abs > .abs-body {
+  flex-basis: 100%; margin-top: 6px; padding: 12px 14px; background: var(--panel);
+  border-radius: 6px; font-size: 0.97rem; line-height: 1.6; color: var(--text);
+}
+
+/* featured entry: wide figure */
+.featured { padding: 4px 0 24px; }
+.featured .title { font-weight: bold; font-size: 1.12rem; }
+.featured .authors { color: var(--muted); }
+.featured .desc { font-size: 1rem; line-height: 1.55; }
+.featured .fig {
+  display: block; width: 100%; border: 1px solid var(--rule); border-radius: 8px;
+  background: #fff; padding: 10px; margin: 14px 0 4px;
+}
+
+/* ---------- publications ---------- */
+.year-group > h2 {
+  font-size: 1.05rem; color: var(--faint); font-weight: 700; margin: 30px 0 2px; font-variant-numeric: tabular-nums;
+}
+.year-group:first-of-type > h2 { margin-top: 10px; }
+
+.plain { list-style: none; margin: 0; padding: 0; }
+.plain li { padding: 12px 0; border-top: 1px solid var(--rule); }
+.plain li:first-child { border-top: none; }
+.plain .t { font-weight: 700; }
+.plain .m { color: var(--muted); font-size: 0.98rem; }
+
+/* Research statement */
+.kicker { display: flex; align-items: center; gap: 11px; color: var(--accent); text-transform: uppercase; font: 650 12px/1.4 var(--sans); letter-spacing: .13em; }
+.kicker span { display: flex; gap: 11px; align-items: center; }
+.kicker span::before { content: ""; width: 24px; height: 1px; background: #7da4d4; }
+.page-research { max-width: 920px; }
+main:has(.page-research) { max-width: 992px; }
+.jump-links { margin: 22px 0 34px; }
+.vision .question, .direction .question { font-size: 1.38rem; color: #153e76; margin: 12px 0; }
+.direction { margin-top: 50px; padding-top: 32px; border-top: 1px solid var(--rule); }
+.direction h2 { margin: 10px 0; font-size: 1.85rem; letter-spacing: -.025em; }
+.direction h3 { font-size: 1.15rem; margin: 26px 0 14px; }
+@media print {
+  .site-header, .site-footer, .filters, .skip-link { display: none; }
+  main.wrap { padding: 0; }
+  body { font-size: 11pt; line-height: 1.4; }
+  h1, h2, h3 { break-after: avoid; }
+  .entry, .selected article { break-inside: avoid; }
+}
+
+@media (max-width: 980px) {
+  .wrap { padding: 0 26px; }
+  .hero { grid-template-columns: 28% 1fr; gap: 4%; }
+  .hero-links { column-gap: 16px; }
+}
+@media (max-width: 800px) {
+  main.wrap { padding-top: 34px; }
+  .hero { grid-template-columns: 1fr; gap: 28px; }
+  .profile { display: grid; grid-template-columns: auto 1fr; gap: 0 22px; text-align: left; align-items: center; }
+  .hero-photo { grid-row: span 3; width: 132px; margin: 0; }
+  .profile h1 { font-size: 2.1rem; }
+  .role, .degree { margin: 0; }
+  .dirs { grid-template-columns: 1fr; gap: 26px; }
+  .dir { display: grid; grid-template-columns: 1fr 34%; column-gap: 28px; }
+  .dir img { grid-column: 2; grid-row: 1 / 3; align-self: center; margin: 0; }
+  .selected { gap: 28px 22px; }
+  .selected img { height: 160px; }
+}
+@media (max-width: 620px) {
+  .wrap { padding: 0 20px; }
+  .header-inner { min-height: 64px; gap: 8px; }
+  .brand { font-size: 18px; gap: 6px; }
+  .brand img { width: 32px; }
+  .site-nav { gap: 15px; font-size: 14px; }
+  .site-nav a:first-child { display: none; }
+  .profile { column-gap: 16px; }
+  .hero-photo { width: clamp(88px, 26vw, 124px); }
+  .profile h1 { font-size: 1.85rem; }
+  .role, .degree { font-size: 13px; line-height: 1.45; }
+  .degree { margin-top: 4px; }
+  .intro { font-size: 16px; }
+  .intro .tagline { font-size: 26px; text-wrap: balance; }
+  .question { font-size: 18px; }
+  .hero-links { display: grid; grid-template-columns: max-content max-content; gap: 4px 28px; }
+  .hero-links a, .links a, .links summary, .filters button, .resources a { min-height: 38px; }
+  .resources a { display: inline-flex; align-items: center; }
+  .jump-links { gap: 8px 14px; }
+  .filters { display: grid; grid-template-columns: repeat(4, 1fr); }
+  .filters [role="status"] { grid-column: 1 / -1; }
+  .filters button { padding-inline: 4px; }
+  h2.section { font-size: 1.55rem; margin: 40px 0 18px; gap: 12px; }
+  .dir { display: block; }
+  .dir img { height: 76px; margin-bottom: 12px; }
+  .dir + .dir { padding-top: 24px; border-top: 1px solid var(--rule); }
+  .selected, .entry { grid-template-columns: 1fr; }
+  .selected img { height: 180px; }
+  .dated li { grid-template-columns: 1fr; gap: 0; }
+  .entry { gap: 10px; }
+  .thumb { width: 100%; height: 150px; }
+  .page-head h1 { font-size: 2rem; }
+  .direction h2 { font-size: 1.5rem; }
+  .direction .question, .vision .question { font-size: 1.18rem; }
+}
+@media (max-width: 370px) {
+  .wrap { padding: 0 14px; }
+  .brand img { display: none; }
+  .site-nav { gap: 10px; }
+  .filters { grid-template-columns: repeat(2, 1fr); }
+}
+</style><script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Xiaoyu Xie","jobTitle":"Senior Research Scientist","worksFor":{"@type":"Organization","name":"Meta"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"Northwestern University"},{"@type":"CollegeOrUniversity","name":"University of Chinese Academy of Sciences"}],"url":"https://xiaoyuxie.top","sameAs":["https://github.com/xiaoyuxie-vico","https://www.linkedin.com/in/xyxie","https://scholar.google.com/citations?user=cFyGKYcAAAAJ"]}</script><meta name="generator" content="Hexo 5.3.0"><link rel="alternate" href="/atom.xml" title="Xiaoyu Xie" type="application/atom+xml">
 </head><body><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="wrap header-inner"><a class="brand" href="/"><img src="/img/mark.svg" width="42" height="32" alt="">Xiaoyu Xie</a><nav class="site-nav" aria-label="Main"><a href="/">Home</a><a href="/Research/">Research</a><a href="/Publications/" aria-current="page">Publications</a></nav></div></header><main class="wrap" id="main" tabindex="-1"><header class="page-head"><h1>Publications</h1><p class="lead"><a href="https://scholar.google.com/citations?user=cFyGKYcAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a> · <a href="#talks">Talks &amp; Media</a> · <a href="#software">Software</a></p></header><article class="page-publications"><div class="filters" role="group" aria-label="Filter publications by research direction" hidden>
 <button type="button" aria-pressed="true" data-filter="all">All papers</button>
 <button type="button" aria-pressed="false" data-filter="discovery">Discovery</button>
