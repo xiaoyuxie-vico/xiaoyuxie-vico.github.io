@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 92" fill="none" stroke-width="1.35">
+  <defs>
+    <path id="wave" d="M4 33C33 34 42 60 70 54S100 3 126 4S161 43 187 43S209 31 227 30"/>
+    <g id="layer"><use href="#wave"/><use href="#wave" x="3" y="2.2"/><use href="#wave" x="6" y="4.4"/><use href="#wave" x="9" y="6.6"/></g>
+  </defs>
+  <use href="#layer" stroke="#bbd6f3"/>
+  <use href="#layer" x="12" y="8.8" stroke="#90bceb"/>
+  <use href="#layer" x="24" y="17.6" stroke="#619bdd"/>
+  <use href="#layer" x="36" y="26.4" stroke="#3372c3"/>
+  <use href="#wave" x="48" y="35.2" stroke="#164998" stroke-width="2"/>
+</svg>

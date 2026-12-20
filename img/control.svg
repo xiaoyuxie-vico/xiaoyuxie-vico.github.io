@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 92" fill="none">
+  <defs>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="4" refY="3" orient="auto"><path d="M0 0L6 3L0 6L1.5 3Z" fill="#245eb2"/></marker>
+  </defs>
+  <g stroke="#a6c7eb" stroke-width="1.2">
+    <path d="M14 65C68 65 73 9 119 9S162 70 202 68S230 47 259 47"/>
+    <path d="M14 75C72 75 81 19 117 19S160 62 201 61S233 47 259 47"/>
+    <path d="M14 49C60 49 64 4 103 4S145 78 200 78S228 47 259 47"/>
+    <path d="M14 83C78 83 91 29 125 29S167 55 202 54S236 47 259 47"/>
+    <path d="M14 47H264" stroke-dasharray="4 5"/>
+  </g>
+  <path d="M14 76C44 76 52 61 70 44S98 16 113 16S144 33 157 47S184 70 199 67S225 47 252 47" stroke="#245eb2" stroke-width="2.2" marker-mid="url(#arrow)"/>
+  <g stroke="#245eb2" stroke-width="2" fill="white">
+    <circle cx="14" cy="76" r="4"/><circle cx="113" cy="16" r="4"/><circle cx="199" cy="67" r="4"/>
+    <circle cx="252" cy="47" r="9"/><circle cx="252" cy="47" r="3" fill="#245eb2"/>
+  </g>
+</svg>
